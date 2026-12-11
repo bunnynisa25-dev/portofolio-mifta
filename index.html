@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi Mifta Khoirunisa">
+  <title>Portfolio | Mifta Khoirunisa</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">mifta<span>.</span></a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+
+          <div class="col-lg-7">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              PERSONAL PORTFOLIO
+            </p>
+
+            <h1>Halo, saya <span>Mifta Khoirunisa.</span></h1>
+
+            <h2 class="hero-subtitle">Mahasiswa Sistem Informasi</h2>
+
+            <p class="hero-description">
+              Saya tertarik mempelajari teknologi, pengembangan website,
+              dan bagaimana teknologi dapat membantu menyelesaikan
+              kebutuhan sehari-hari.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#portfolio" class="btn btn-pink">
+                Lihat Proyek Saya ↗
+              </a>
+
+              <a href="#contact" class="btn btn-outline-pink">
+                Hubungi Saya
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <span>Universitas Pamulang</span>
+              <span class="meta-separator">•</span>
+              <span>Serang</span>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="profile-wrap">
+
+              <div class="profile-decoration decoration-one"></div>
+              <div class="profile-decoration decoration-two"></div>
+
+              <div class="profile-card">
+                <div class="profile-image-area">
+
+                  <img id="profilePreview"
+                    src=""
+                    alt="Foto profil Mifta Khoirunisa"
+                    hidden>
+
+                  <div id="profilePlaceholder" class="profile-placeholder">
+                    <span>MK</span>
+                    <small>Foto Profil</small>
+                  </div>
+
+                </div>
+
+                <label for="profileUpload" class="upload-label">
+                  ＋ Tambahkan foto profil
+                </label>
+
+                <input type="file" id="profileUpload" accept="image/*" hidden>
+
+                <div class="profile-caption">
+                  <strong>Mifta Khoirunisa</strong>
+                  <span>Information Systems Student</span>
+                </div>
+              </div>
+
+              <div class="floating-note">
+                <span>✦</span> Keep learning, keep growing
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section-padding">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>Tentang <span>Saya</span></h2>
+          <p>Mengenal lebih dekat latar belakang dan perjalanan akademik saya.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+          <div class="col-lg-7">
+            <div class="about-card h-100">
+
+              <h3>Perkenalkan, saya Mifta!</h3>
+
+              <p>
+                Saya merupakan mahasiswa Program Studi Sistem Informasi
+                di Universitas Pamulang Kampus Serang. Saat ini saya
+                sedang mempelajari berbagai hal di bidang teknologi
+                informasi, khususnya pemrograman web, analisis sistem,
+                dan pengelolaan data.
+              </p>
+
+              <p>
+                Melalui proses belajar dan berbagai tugas perkuliahan,
+                saya berusaha mengembangkan kemampuan teknis, kreativitas,
+                serta cara berpikir yang terstruktur. Portfolio ini menjadi
+                tempat untuk menampilkan proses belajar dan proyek yang
+                telah saya kerjakan.
+              </p>
+
+              <a class="text-link" href="#contact">
+                Mari terhubung →
+              </a>
+
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="info-card h-100">
+
+              <h3>Informasi Pribadi</h3>
+
+              <div class="info-row">
+                <span>Nama</span>
+                <strong>Mifta Khoirunisa</strong>
+              </div>
+
+              <div class="info-row">
+                <span>NIM</span>
+                <strong>241091700232</strong>
+              </div>
+
+              <div class="info-row">
+                <span>Universitas</span>
+                <strong>Universitas Pamulang</strong>
+              </div>
+
+              <div class="info-row">
+                <span>Kampus</span>
+                <strong>Serang</strong>
+              </div>
+
+              <div class="info-row">
+                <span>Program Studi</span>
+                <strong>Sistem Informasi</strong>
+              </div>
+
+              <div class="info-row">
+                <span>Semester</span>
+                <strong>4</strong>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-padding soft-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I CAN DO</p>
+          <h2>Skills & <span>Abilities</span></h2>
+          <p>Kemampuan yang sedang saya pelajari dan kembangkan.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3">
+            <div class="skill-card">
+              <div class="skill-icon">⌘</div>
+              <h3>HTML</h3>
+              <p>Menyusun struktur dan konten halaman website.</p>
+              <div class="skill-track">
+                <span style="width:75%"></span>
+              </div>
+              <small>Dasar – Menengah</small>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="skill-card">
+              <div class="skill-icon">✿</div>
+              <h3>CSS</h3>
+              <p>Mengatur tampilan, warna, layout, dan responsivitas.</p>
+              <div class="skill-track">
+                <span style="width:65%"></span>
+              </div>
+              <small>Dasar – Menengah</small>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="skill-card">
+              <div class="skill-icon">JS</div>
+              <h3>JavaScript</h3>
+              <p>Membuat fitur website menjadi lebih interaktif.</p>
+              <div class="skill-track">
+                <span style="width:45%"></span>
+              </div>
+              <small>Dasar</small>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="skill-card">
+              <div class="skill-icon">▦</div>
+              <h3>Bootstrap</h3>
+              <p>Membantu membangun layout website responsif.</p>
+              <div class="skill-track">
+                <span style="width:55%"></span>
+              </div>
+              <small>Dasar</small>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="skill-note">
+          *Persentase kemampuan merupakan gambaran awal dan dapat disesuaikan
+          dengan kemampuan sebenarnya.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section-padding">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">MY RECENT WORK</p>
+          <h2>Proyek & <span>Portfolio</span></h2>
+          <p>Beberapa contoh proyek latihan dan tugas perkuliahan.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card">
+              <div class="project-visual visual-one">
+                <span>01</span>
+                <div class="mock-window">
+                  <i></i><i></i><i></i>
+                  <b>My Portfolio</b>
+                  <small>Welcome to my website</small>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type">WEB DEVELOPMENT</span>
+                <h3>Website Portfolio Pribadi</h3>
+                <p>
+                  Website untuk memperkenalkan profil, kemampuan,
+                  dan hasil karya dalam satu halaman.
+                </p>
+                <div class="tag-list">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card">
+              <div class="project-visual visual-two">
+                <span>02</span>
+                <div class="finance-art">
+                  <b>Rp</b>
+                  <strong>Kas Keuangan</strong>
+                  <small>Catatan pemasukan & pengeluaran</small>
+                  <div class="finance-line"></div>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type">UI/UX DESIGN</span>
+                <h3>Aplikasi Kas Keuangan</h3>
+                <p>
+                  Konsep antarmuka aplikasi untuk membantu bendahara
+                  mencatat pemasukan dan pengeluaran.
+                </p>
+                <div class="tag-list">
+                  <span>Figma</span><span>UI Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card">
+              <div class="project-visual visual-three">
+                <span>03</span>
+                <div class="attendance-art">
+                  <b>Presensi</b>
+                  <div class="attendance-check">✓</div>
+                  <small>Data kehadiran mahasiswa</small>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type">SYSTEM ANALYSIS</span>
+                <h3>Sistem Presensi Mahasiswa</h3>
+                <p>
+                  Rancangan sistem untuk membantu proses pencatatan
+                  dan pemantauan kehadiran mahasiswa.
+                </p>
+                <div class="tag-list">
+                  <span>Analisis Sistem</span><span>UML</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card">
+              <div class="project-visual visual-four">
+                <span>04</span>
+                <div class="hospital-art">
+                  ✚
+                  <b>Health Center</b>
+                  <small>Informasi layanan kesehatan</small>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type">WEB CONCEPT</span>
+                <h3>Website Informasi Rumah Sakit</h3>
+                <p>
+                  Konsep website untuk menyajikan informasi layanan,
+                  jadwal, dan fasilitas kesehatan.
+                </p>
+                <div class="tag-list">
+                  <span>HTML</span><span>CSS</span><span>Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card">
+              <div class="project-visual visual-five">
+                <span>05</span>
+                <div class="library-art">
+                  ▤
+                  <b>Library System</b>
+                  <small>Data buku & peminjaman</small>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type">DATABASE DESIGN</span>
+                <h3>Sistem Perpustakaan</h3>
+                <p>
+                  Rancangan pengelolaan data buku, anggota,
+                  dan transaksi peminjaman perpustakaan.
+                </p>
+                <div class="tag-list">
+                  <span>Database</span><span>ERD</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card more-card">
+              <div class="more-symbol">✦</div>
+              <h3>Terus Berkembang</h3>
+              <p>
+                Proyek dan pengalaman baru akan ditambahkan
+                seiring proses belajar saya.
+              </p>
+              <a href="#contact" class="text-link">Hubungi saya →</a>
+            </article>
+          </div>
+
+        </div>
+
+        <p class="project-note">
+          Catatan: Lima proyek di atas merupakan contoh deskripsi portfolio.
+          Sesuaikan dengan tugas atau karya yang benar-benar pernah kamu buat.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-padding soft-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Hubungi <span>Saya</span></h2>
+          <p>Terbuka untuk terhubung, berdiskusi, dan belajar bersama.</p>
+        </div>
+
+        <div class="contact-card">
+
+          <div class="contact-intro">
+            <div class="contact-icon">✉</div>
+            <h3>Punya pesan untuk saya?</h3>
+            <p>
+              Kirim pesan melalui formulir berikut. Pastikan alamat email
+              sudah benar agar saya dapat menghubungi kembali.
+            </p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label for="visitorName" class="form-label">Nama</label>
+                <input type="text" class="form-control"
+                  id="visitorName" placeholder="Nama kamu" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="visitorEmail" class="form-label">Email</label>
+                <input type="email" class="form-control"
+                  id="visitorEmail" placeholder="nama@email.com" required>
+              </div>
+
+              <div class="col-12">
+                <label for="visitorMessage" class="form-label">Pesan</label>
+                <textarea class="form-control" id="visitorMessage"
+                  rows="4" placeholder="Tulis pesan di sini..." required></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-pink">
+                  Kirim melalui Email ↗
+                </button>
+              </div>
+
+            </div>
+          </form>
+
+          <p id="formMessage" class="form-message" role="status"></p>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row
+      justify-content-between align-items-center gap-2">
+
+      <a class="navbar-brand" href="#home">mifta<span>.</span></a>
+
+      <p>
+        © <span id="currentYear"></span>
+        Mifta Khoirunisa. Dibuat untuk pembelajaran Pemrograman Web 1.
+      </p>
+
+      <a href="#home" class="back-top">Kembali ke atas ↑</a>
+
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- File JavaScript sendiri -->
+  <script src="script.js"></script>
+
+</body>
+</html>
